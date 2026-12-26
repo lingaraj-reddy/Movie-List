@@ -1,0 +1,39 @@
+# Superstore Sales and Profit Analysis
+
+An exploratory analysis of the Sample Superstore dataset to understand sales and profit across categories, regions, states and customers.
+
+## Dataset
+
+`Sample - Superstore.csv` contains 9,994 order lines and 21 columns, including order and ship dates, customer segment, location, product category, sales, quantity, discount and profit. It has no missing values or duplicate rows.
+
+## Workflow
+
+1. Loaded and inspected the data.
+2. Converted order and ship dates to datetime and extracted year, month and day.
+3. Calculated total sales and profit.
+4. Visualised performance by category, region, country and state.
+5. Compared customer performance in California and New York.
+
+## Key Results
+
+- **Total sales:** $2,297,201
+- **Total profit:** $286,397
+- **Overall profit margin:** 12.5%
+
+| Category | Order lines | Profit |
+|---|---|---|
+| Technology | 1,847 | $145,455 |
+| Office Supplies | 6,026 | $122,491 |
+| Furniture | 2,121 | $18,451 |
+
+Technology earned the most profit. Furniture earned far less than the other categories, despite having more order lines than Technology.
+
+## Tools
+
+Python, pandas, NumPy, Matplotlib, Seaborn
+
+## How to Run
+
+1. Install the libraries: `pip install pandas numpy matplotlib seaborn`
+2. Place `Sample - Superstore.csv` in the working folder.
+3. Run the notebook cells in order.
